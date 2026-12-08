@@ -98,7 +98,7 @@ const project = [
       },
       {
         label: "Design System / Tokens",
-        url: "https://www.figma.com/design/okJUXgYj9fxSu3xwZhkM8p/FCC-Project-2?node-id=163-63&t=LZOO0ftYLu1YLkTN-1"
+        url: "https://github.com/ernest-jere/phlox-construction/blob/main/phlox-construction.tokens.json"
       },
       {
         label: "Component Library / Token Compiler",

@@ -97,7 +97,7 @@ const project = [
         url: "https://www.figma.com/proto/okJUXgYj9fxSu3xwZhkM8p/FCC-Project-2?node-id=173-334&t=G2HYRqJ1uxGTLqQ4-1&scaling=scale-down&content-scaling=fixed&page-id=141%3A180&starting-point-node-id=173%3A334"
       },
       {
-        label: "Design System & Tokens",
+        label: "Design System / Tokens",
         url: "https://www.figma.com/design/okJUXgYj9fxSu3xwZhkM8p/FCC-Project-2?node-id=163-63&t=LZOO0ftYLu1YLkTN-1"
       },
       {

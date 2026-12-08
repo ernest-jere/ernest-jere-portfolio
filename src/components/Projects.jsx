@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { ExternalLink } from "lucide-react";
 
-const CATEGORIES = ["All", "Full-Stack", "UX/UI Design", "Print Design"];
+const CATEGORIES = ["All", "Design-to-Code", "Full-Stack", "UX/UI Design", "Print Design"];
 
 const project = [
   {
@@ -34,7 +34,7 @@ const project = [
   {
     id: 4,
     title: "InvestTrack: End-to-End Fintech UX/UI & Live Equity Dashboard",
-    category: "Full-Stack",
+    category: "Design-to-Code",
     Description: "An end-to-end product design and full-stack engineering showcase bridging UX/UI strategy and production code. Starts from agile FigJam work breakdown structures and high-fidelity mobile prototypes in Figma, culminating in a Node.js automation pipeline that compiles Figma design variables into Tailwind CSS v4 @theme tokens. Streams live NYSE and JSE ADR market quotes via Finnhub REST API with USD/ZAR conversion, live market hours status, weighted Beta risk scoring, Sector Allocation analytics, a 7-day net worth chart, and CSV exports.",
     image: "/projects/InvestTrack.png",
     url: "https://stock-investment-app-mrh1.vercel.app/",
@@ -59,7 +59,7 @@ const project = [
   {
     id: 5,
     title: "StoreHouse: End-to-End Food Delivery UX/UI & React App",
-    category: "Full-Stack",
+    category: "Design-to-Code",
     Description: "An end-to-end mobile-first food delivery application bridging high-fidelity Figma prototyping with production React code via a custom Node.js automation script (parse-tokens.js) that compiles Figma design variables directly into Tailwind CSS v4 @theme tokens. Features interactive category filtering, real-time search, a dynamic spice-level slider, portion steppers, toppings/sides customizers, a slide-over multi-item cart drawer, Light/Dark theme switching, and ZAR checkout with 15% VAT calculation.",
     image: "/projects/Storehouse.png",
     url: "https://storehouse-food-delivery.vercel.app/",
@@ -83,7 +83,7 @@ const project = [
   {
     id: 6,
     title: "Phlox Construction: Corporate Landing Page & Design System",
-    category: "Full-Stack",
+    category: "Design-to-Code",
     Description: "An end-to-end corporate construction website bridging a scalable Figma Design System and reusable Component Library with production React and Tailwind CSS v4 code. Driven by an automated Node.js token compiler (build-tokens.js) that transforms Figma Variables into @theme tokens with Light/Dark mode switching, featuring an industrial hero section, overlapping editorial site photography, leadership team cards, and newsletter conversion flows.",
     image: "/projects/Construction Landing Page.png",
     url: "https://phlox-construction-ten.vercel.app/",

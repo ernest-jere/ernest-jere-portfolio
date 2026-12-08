@@ -41,8 +41,9 @@ const project = [
     links: [
       { label: "Live App", url: "https://stock-investment-app-mrh1.vercel.app/" },
       { label: "Figma Prototype", url: "https://www.figma.com/proto/uxlO9aNtkP77XavfqRRIXA/Stock-Ivestiment-App?node-id=42-31&t=EJzK9XqFgrkYjqnv-1&scaling=scale-down&content-scaling=fixed&page-id=16%3A177&starting-point-node-id=42%3A31" },
+      { lable: "Design System & Tokens", url: "https://github.com/ernest-jere/stock-investment-app/blob/main/tokens.json" },
+      { label: "Component Library / Token Compiler", url: "https://www.figma.com/design/uxlO9aNtkP77XavfqRRIXA/Stock-Ivestiment-App?node-id=414-480&t=ZMTLq2BtR5PjQXLB-1" },
       { label: "FigJam WBS", url: "https://www.figma.com/board/whEPukfBAWv2O2Rn4yChRh/Stocks-Figjam?node-id=0-1&t=JapqsjIrpypuKNGY-1" },
-      { label: "tokens.json", url: "https://github.com/ernest-jere/stock-investment-app/blob/main/design-tokens.tokens.json" }
     ],
     tag: [
       "ReactJS",
@@ -65,8 +66,8 @@ const project = [
     links: [
       { label: "Live App", url: "https://storehouse-food-delivery.vercel.app/" },
       { label: "Figma Prototype", url: "https://www.figma.com/proto/jduPg8DbrCNQgYeFY03sn1/Food-Delivery-App?node-id=5-23&t=EBoVUc6tpJidxfzM-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2" },
-      { label: "tokens.json (Figma Variables)", url: "https://github.com/ernest-jere/storehouse-food-delivery/blob/main/tokens.json" },
-      { label: "parse-tokens.js (Token Compiler)", url: "https://github.com/ernest-jere/storehouse-food-delivery/blob/main/parse-tokens.js" }
+      { label: "Design System & Tokens", url: "https://github.com/ernest-jere/storehouse-food-delivery/blob/main/tokens.json" },
+      { label: "Component Library / Token Compiler", url: "https://github.com/ernest-jere/storehouse-food-delivery/blob/main/parse-tokens.js" }
     ],
     tag: [
       "ReactJS",
@@ -81,22 +82,26 @@ const project = [
   },
   {
     id: 6,
-    title: "Phlox Construction Corporate Landing Page & Design System",
-    category: "UX/UI Design",
-    Description: "A structured corporate construction website prototype backed by a scalable Figma Design System and reusable Component Library. Features an impactful industrial hero section, overlapping editorial photography, leadership team cards, and newsletter conversion flows.",
+    title: "Phlox Construction: Corporate Landing Page & Design System",
+    category: "Full-Stack",
+    Description: "An end-to-end corporate construction website bridging a scalable Figma Design System and reusable Component Library with production React and Tailwind CSS v4 code. Driven by an automated Node.js token compiler (build-tokens.js) that transforms Figma Variables into @theme tokens with Light/Dark mode switching, featuring an industrial hero section, overlapping editorial site photography, leadership team cards, and newsletter conversion flows.",
     image: "/projects/Construction Landing Page.png",
-    url: "https://www.figma.com/proto/okJUXgYj9fxSu3xwZhkM8p/FCC-Project-2?node-id=173-334&t=G2HYRqJ1uxGTLqQ4-1&scaling=scale-down&content-scaling=fixed&page-id=141%3A180&starting-point-node-id=173%3A334",
+    url: "https://phlox-construction-ten.vercel.app/",
     links: [
+      {
+        label: "Live App",
+        url: "https://phlox-construction-ten.vercel.app/"
+      },
       {
         label: "Figma Prototype",
         url: "https://www.figma.com/proto/okJUXgYj9fxSu3xwZhkM8p/FCC-Project-2?node-id=173-334&t=G2HYRqJ1uxGTLqQ4-1&scaling=scale-down&content-scaling=fixed&page-id=141%3A180&starting-point-node-id=173%3A334"
       },
       {
-        label: "Design System",
-        url: "https://www.figma.com/design/okJUXgYj9fxSu3xwZhkM8p/FCC-Project-2?node-id=0-1&t=Hs4cBq5eHnOM3tKi-1"
+        label: "Design System & Tokens",
+        url: "https://www.figma.com/design/okJUXgYj9fxSu3xwZhkM8p/FCC-Project-2?node-id=163-63&t=LZOO0ftYLu1YLkTN-1"
       },
       {
-        label: "Component Library",
+        label: "Component Library / Token Compiler",
         url: "https://www.figma.com/design/okJUXgYj9fxSu3xwZhkM8p/FCC-Project-2?node-id=163-63&t=Hs4cBq5eHnOM3tKi-1"
       }
     ],

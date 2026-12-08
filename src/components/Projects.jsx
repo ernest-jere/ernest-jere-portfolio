@@ -41,7 +41,7 @@ const project = [
     links: [
       { label: "Live App", url: "https://stock-investment-app-mrh1.vercel.app/" },
       { label: "Figma Prototype", url: "https://www.figma.com/proto/uxlO9aNtkP77XavfqRRIXA/Stock-Ivestiment-App?node-id=42-31&t=EJzK9XqFgrkYjqnv-1&scaling=scale-down&content-scaling=fixed&page-id=16%3A177&starting-point-node-id=42%3A31" },
-      { lable: "Design System & Tokens", url: "https://github.com/ernest-jere/stock-investment-app/blob/main/tokens.json" },
+      { lable: "Design System / Tokens", url: "https://github.com/ernest-jere/stock-investment-app/blob/main/tokens.json" },
       { label: "Component Library / Token Compiler", url: "https://www.figma.com/design/uxlO9aNtkP77XavfqRRIXA/Stock-Ivestiment-App?node-id=414-480&t=ZMTLq2BtR5PjQXLB-1" },
       { label: "FigJam WBS", url: "https://www.figma.com/board/whEPukfBAWv2O2Rn4yChRh/Stocks-Figjam?node-id=0-1&t=JapqsjIrpypuKNGY-1" },
     ],
@@ -66,7 +66,7 @@ const project = [
     links: [
       { label: "Live App", url: "https://storehouse-food-delivery.vercel.app/" },
       { label: "Figma Prototype", url: "https://www.figma.com/proto/jduPg8DbrCNQgYeFY03sn1/Food-Delivery-App?node-id=5-23&t=EBoVUc6tpJidxfzM-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2" },
-      { label: "Design System & Tokens", url: "https://github.com/ernest-jere/storehouse-food-delivery/blob/main/tokens.json" },
+      { label: "Design System / Tokens", url: "https://github.com/ernest-jere/storehouse-food-delivery/blob/main/tokens.json" },
       { label: "Component Library / Token Compiler", url: "https://github.com/ernest-jere/storehouse-food-delivery/blob/main/parse-tokens.js" }
     ],
     tag: [

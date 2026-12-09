@@ -82,7 +82,7 @@ const project = [
   },
   {
     id: 6,
-    title: "Phlox Construction: Corporate Landing Page & Design System",
+    title: "sandless Construction: Corporate Landing Page & Design System",
     category: "Design-to-Code",
     Description: "An end-to-end corporate construction website bridging a scalable Figma Design System and reusable Component Library with production React and Tailwind CSS v4 code. Driven by an automated Node.js token compiler (build-tokens.js) that transforms Figma Variables into @theme tokens with Light/Dark mode switching, featuring an industrial hero section, overlapping editorial site photography, leadership team cards, and newsletter conversion flows.",
     image: "/projects/Construction Landing Page.png",

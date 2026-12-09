@@ -109,6 +109,42 @@ const project = [
   },
   {
     id: 7,
+    title: "VoyaSafari: Global Travel & Safari Booking Platform",
+    category: "Design-to-Code",
+    Description: "An end-to-end luxury safari and global travel booking application bridging a dark-mode Figma prototype with production React and Tailwind CSS v4 code. Driven by an automated Node.js token compiler (build-tokens.js) that transforms Figma Variables into semantic @theme tokens with Dark/Light mode switching, featuring an interactive destination and guest search engine, region filtering, real-time ZAR/USD currency conversion, regional destination showcases, verified traveler reviews, and an interactive reservation modal.",
+    image: "/projects/Travel Website.png",
+    url: "https://safari-travel-app.vercel.app/",
+    links: [
+      {
+        label: "Live App",
+        url: "https://safari-travel-app.vercel.app/"
+      },
+      {
+        label: "Figma Prototype",
+        url: "https://www.figma.com/proto/gCDMMiiG8rCls6p1zoHuyB/Travel-Website?node-id=11-86&viewport=291%2C74%2C0.13&t=FPWNFkQ07OBL5IQS-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1"
+      },
+      {
+        label: "Design System / Tokens",
+        url: "https://github.com/ernest-jere/safari-travel-app/blob/main/safari-travel-app.tokens.json"
+      },
+      {
+        label: "Component Library / Token Compiler",
+        url: "https://github.com/ernest-jere/safari-travel-app/blob/main/build-tokens.js"
+      }
+    ],
+    tag: [
+      "ReactJS",
+      "Tailwind CSS v4",
+      "Figma Variables",
+      "W3C Design Tokens",
+      "Node.js Automation",
+      "Dark Mode",
+      "Vite",
+      "Vercel"
+    ]
+  },
+  {
+    id: 8,
     title: "Life Cycle of a Butterfly Educational Poster",
     category: "Print Design",
     Description: "A single-page educational classroom poster designed in Adobe InDesign for KS1 learners (ages 5–7). Structured with custom paragraph styles, master pages, and layered artwork to break down the four stages of butterfly metamorphosis into an engaging, easy-to-read visual sequence.",
@@ -117,7 +153,7 @@ const project = [
     tag: ["InDesign", "Print Design", "Educational Editorial", "Typography", "Layout"]
   },
   {
-    id: 8,
+    id: 9,
     title: "EcooGraphix Industrial Trifold Brochure",
     category: "Print Design",
     Description: "A professional 6-panel technical product brochure designed in Adobe InDesign for a global print-packaging supplier, featuring complex data tables, geographic distribution maps, and print-ready prepress layouts.",
@@ -126,7 +162,7 @@ const project = [
     tag: ["InDesign", "Print Design", "Layout", "Technical Editorial"]
   },
   {
-    id: 9,
+    id: 10,
     title: "Standard Work Procedures Book Cover Layout",
     category: "Print Design",
     Description: "A professional full-bleed book cover designed in Adobe InDesign for a technical printing industry manual, featuring structured typography, a precise multi-panel print layout, and automated spine text alignment.",
@@ -135,22 +171,13 @@ const project = [
     tag: ["InDesign", "Print Design", "Cover Layout", "Technical Editorial"]
   },
   {
-    id: 10,
+    id: 11,
     title: "Base360 Omnichannel Landing Page Prototype",
     category: "UX/UI Design",
     Description: "A world-class e-commerce and corporate light-mode landing page design tracking an end-to-end AI agent automation flow—from public social media comments to CRM lead conversion and automated voice outreach.",
     image: "/projects/Base360.png",
     url: "https://figma.com",
     tag: ["Figma", "HIFI Prototype", "UX/UI Flow", "Bento Grid", "Product Strategy"]
-  },
-  {
-    id: 11,
-    title: "Safari & Global Travel Booking Landing Page",
-    category: "UX/UI Design",
-    Description: "A high-contrast, dark-mode travel and safari booking landing page prototype featuring an interactive destination search bar, curated international attraction carousels with star ratings, social proof Google Reviews, a regional destination showcase grid, and key platform trust metrics.",
-    image: "/projects/Travel Website.png",
-    url: "https://figma.com",
-    tag: ["Figma", "HIFI Prototype", "UX/UI Design", "Dark Mode", "Landing Page"]
   }
 ];
 export const Projects = () => {

@@ -213,6 +213,31 @@ const project = [
       "ATS Dashboard",
       "UX/UI Design"
     ]
+  },
+  {
+    id: 13,
+    title: "Mobile Travel & Destination Booking App UI",
+    category: "UX/UI Design",
+    Description: "A mobile-first travel and destination discovery interface built in Figma from a modular component library. Designed with reusable mobile navigation headers, destination search inputs, category filter chips, featured tour cards, and interactive booking flows optimized for thumb-friendly mobile navigation.",
+    image: "/projects/Mobile Travel UI.png",
+    url: "https://www.figma.com/proto/50qXhqdSwL4PWZoGmHuRfl/FCC-Project-2-Mobile-Design?node-id=22-23&viewport=533%2C550%2C0.62&t=yc1sFwU6O4yhdnIr-1&scaling=scale-down&content-scaling=fixed&page-id=19%3A2",
+    links: [
+      {
+        label: "Figma Prototype",
+        url: "https://www.figma.com/proto/50qXhqdSwL4PWZoGmHuRfl/FCC-Project-2-Mobile-Design?node-id=22-23&viewport=533%2C550%2C0.62&t=yc1sFwU6O4yhdnIr-1&scaling=scale-down&content-scaling=fixed&page-id=19%3A2"
+      },
+      {
+        label: "Component Library",
+        url: "https://www.figma.com/design/50qXhqdSwL4PWZoGmHuRfl/FCC-Project-2-Mobile-Design?node-id=22-23&t=2YVPg2A7ADh1VZiE-1"
+      }
+    ],
+    tag: [
+      "Figma",
+      "Component Library",
+      "Mobile UI",
+      "HIFI Prototype",
+      "UX/UI Design"
+    ]
   }
 ];
 export const Projects = () => {

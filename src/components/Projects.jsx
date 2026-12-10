@@ -176,8 +176,40 @@ const project = [
     category: "UX/UI Design",
     Description: "A world-class e-commerce and corporate light-mode landing page design tracking an end-to-end AI agent automation flow—from public social media comments to CRM lead conversion and automated voice outreach.",
     image: "/projects/Base360.png",
-    url: "https://figma.com",
-    tag: ["Figma", "HIFI Prototype", "UX/UI Flow", "Bento Grid", "Product Strategy"]
+    url: "https://www.figma.com/proto/iJTiuqFZKkx0rjbqtMMoAz/BASE360-Landing-Page?node-id=8-66&viewport=255%2C185%2C0.25&t=4ylqREBgpOeDII3J-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=8%3A66&page-id=8%3A65",
+    links: [
+      {
+        label: "Figma Prototype",
+        url: "https://www.figma.com/proto/iJTiuqFZKkx0rjbqtMMoAz/BASE360-Landing-Page?node-id=8-66&viewport=255%2C185%2C0.25&t=4ylqREBgpOeDII3J-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=8%3A66&page-id=8%3A65"
+      },
+      {
+        label: "Component Library",
+        url: "https://www.figma.com/design/iJTiuqFZKkx0rjbqtMMoAz/BASE360-Landing-Page?node-id=0-1&t=RNDo2BZX6Ql9MLnS-1"]
+  },
+    {
+    id: 12,
+    title: "Applicant Tracking & Recruitment Portal UI",
+    category: "UX/UI Design",
+    Description: "A modular, component-based ATS (Applicant Tracking System) web interface designed in Figma. Built from a reusable atomic component library—featuring top navigation bars, breadcrumb tags, job metadata headers, action button variants (Edit, View, Published), pipeline stage filter tabs with counter badges, candidate list rows, and pagination controls—assembled into a responsive desktop recruiting dashboard.",
+    image: "/projects/Recruitment Portal UI.pdf",
+    url: "https://www.figma.com/proto/738psAQX9uH83V2hxTCPSL/FCC-Project-2-Web-Page-Design?node-id=1-278&p=f&viewport=25%2C63%2C0.51&t=bEwHvYOKU2pcL0JK-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A2",
+    links: [
+      {
+        label: "Figma Prototype",
+        url: "https://www.figma.com/proto/738psAQX9uH83V2hxTCPSL/FCC-Project-2-Web-Page-Design?node-id=1-278&p=f&viewport=25%2C63%2C0.51&t=bEwHvYOKU2pcL0JK-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A2"
+      },
+      {
+        label: "Component Library",
+        url: "https://www.figma.com/design/738psAQX9uH83V2hxTCPSL/FCC-Project-2-Web-Page-Design?node-id=0-1&t=ugzLlLOj9ZaKsecN-1"
+      }
+    ],
+    tag: [
+      "Figma",
+      "Component Library",
+      "Design Systems",
+      "ATS Dashboard",
+      "UX/UI Design"
+    ]
   }
 ];
 export const Projects = () => {

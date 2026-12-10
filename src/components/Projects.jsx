@@ -184,9 +184,12 @@ const project = [
       },
       {
         label: "Component Library",
-        url: "https://www.figma.com/design/iJTiuqFZKkx0rjbqtMMoAz/BASE360-Landing-Page?node-id=0-1&t=RNDo2BZX6Ql9MLnS-1"]
+        url: "https://www.figma.com/design/iJTiuqFZKkx0rjbqtMMoAz/BASE360-Landing-Page?node-id=0-1&t=RNDo2BZX6Ql9MLnS-1"
+      }
+    ],
+    tag: ["Figma", "HIFI Prototype", "UX/UI Flow", "Bento Grid", "Product Strategy"]
   },
-    {
+  {
     id: 12,
     title: "Applicant Tracking & Recruitment Portal UI",
     category: "UX/UI Design",

@@ -194,7 +194,7 @@ const project = [
     title: "Applicant Tracking & Recruitment Portal UI",
     category: "UX/UI Design",
     Description: "A modular, component-based ATS (Applicant Tracking System) web interface designed in Figma. Built from a reusable atomic component library—featuring top navigation bars, breadcrumb tags, job metadata headers, action button variants (Edit, View, Published), pipeline stage filter tabs with counter badges, candidate list rows, and pagination controls—assembled into a responsive desktop recruiting dashboard.",
-    image: "/projects/Recruitment Portal UI.pdf",
+    image: "/projects/Recruitment Portal UI.png",
     url: "https://www.figma.com/proto/738psAQX9uH83V2hxTCPSL/FCC-Project-2-Web-Page-Design?node-id=1-278&p=f&viewport=25%2C63%2C0.51&t=bEwHvYOKU2pcL0JK-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A2",
     links: [
       {

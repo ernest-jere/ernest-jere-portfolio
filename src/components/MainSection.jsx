@@ -24,7 +24,7 @@ export const MainSection = () => {
           </h1>
 
           <p className="text-base sm:text-lg md:text-xl text-foreground/75 max-w-2xl mx-auto leading-relaxed animate-fade-in-delay-3">
-            Bridging 5+ years of prepress precision with scalable{" "}
+            Bridging 10+ years of prepress precision with scalable{" "}
             <span className="font-semibold text-foreground">Figma Design Systems</span>, automated{" "}
             <span className="font-semibold text-foreground">W3C Token Pipelines</span>, and
             production <span className="font-semibold text-foreground">React + Tailwind CSS v4</span>{" "}

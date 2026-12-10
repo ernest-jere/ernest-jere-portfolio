@@ -18,7 +18,7 @@ export const AboutSection = () => {
     {
       title: "UI/UX & Print Precision",
       description:
-        "Applying 5+ years of prepress grid math, typography, and preflight QA to digital component libraries.",
+        "Applying 10+ years of prepress grid math, typography, and preflight QA to digital component libraries.",
       icon: Palette
     }
   ];
@@ -45,7 +45,7 @@ export const AboutSection = () => {
               <span className="font-semibold text-foreground">
                 BSc (Hons) in Computing &amp; IT
               </span>{" "}
-              with <span className="font-semibold text-foreground">5+ years of DTP prepress</span>{" "}
+              with <span className="font-semibold text-foreground">10+ years of DTP prepress</span>{" "}
               production experience. I specialize in eliminating the translation gap between UI
               design systems and production React code.
             </p>

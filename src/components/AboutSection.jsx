@@ -76,14 +76,15 @@ export const AboutSection = () => {
             <span>Get In Touch</span>
             <ArrowRight className="w-4 h-4" />
           </a>
-          <a
-            href="/Ernest Jere_Design Engineer_Frontend Developer_CV"
-            download="Ernest Jere_Design Engineer_Frontend Developer_CV"
+                    <a
+            href="/Ernest_Designer_Dev_CV.pdf"
+            download="Ernest_Jere_Design_Engineer_CV.pdf"
             className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3 rounded-full bg-card border border-primary text-primary font-semibold transition-all duration-300 hover:bg-primary/10 active:scale-95"
           >
             <span>Download CV</span>
             <Download className="w-4 h-4" />
           </a>
+
         </div>
 
         {/* 3. BOTTOM LAYOUT: Theme-Adaptive Core Pillars Grid */}

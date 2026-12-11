@@ -77,7 +77,7 @@ export const AboutSection = () => {
             <ArrowRight className="w-4 h-4" />
           </a>
                     <a
-            href="/Ernest_Designer_Dev_CV.pdf"
+            href="/Ernest_Jere_Design_Engineer_CV.pdf"
             download="Ernest_Jere_Design_Engineer_CV.pdf"
             className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3 rounded-full bg-card border border-primary text-primary font-semibold transition-all duration-300 hover:bg-primary/10 active:scale-95"
           >

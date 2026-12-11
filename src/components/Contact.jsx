@@ -12,7 +12,7 @@ export const Contact = () => {
     formData.append("access_key", "56b56248-1731-4ac1-8823-adab6d7046f9");
 
     try {
-      const response = await fetch("https://web3forms.com", {
+      const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: {
           Accept: "application/json"
@@ -110,7 +110,7 @@ export const Contact = () => {
               <div className="flex space-x-3">
                 {/* LinkedIn */}
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/ernest-jere-8b711686"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="LinkedIn"
@@ -123,7 +123,7 @@ export const Contact = () => {
 
                 {/* Instagram */}
                 <a
-                  href="https://instagram.com"
+                  href="https://www.instagram.com/makhujere/"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram"
@@ -136,7 +136,7 @@ export const Contact = () => {
 
                 {/* Facebook */}
                 <a
-                  href="https://facebook.com"
+                  href="https://www.facebook.com/ernest.jere?mibextid=ZbWKwL"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Facebook"

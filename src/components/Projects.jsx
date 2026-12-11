@@ -6,33 +6,6 @@ const CATEGORIES = ["All", "Design-to-Code", "Full-Stack", "UX/UI Design", "Prin
 const project = [
   {
     id: 1,
-    title: "Crypto Prices Tracker",
-    category: "Full-Stack",
-    Description: "A real-time cryptocurrency dashboard featuring a responsive 7-day historical price chart, live token statistics, and automated API-driven data syncing.",
-    image: "/projects/Crypto Tracker.png",
-    url: "https://crypto-price-website-six.vercel.app/",
-    tag: ["Html", "Css", "ReactJS", "Vite", "Recharts"]
-  },
-  {
-    id: 2,
-    title: "StoreHouse E-Commerce Store",
-    category: "Full-Stack",
-    Description: "A fully functional online shopping front-end application featuring product listings, detailed item views, and intuitive 'Add to Cart' functionality.",
-    image: "/projects/E-commerce App.png",
-    url: "https://ecommerce-website-ernest-jere1.vercel.app",
-    tag: ["Html", "Css", "ReactJS", "Tailwind"]
-  },
-  {
-    id: 3,
-    title: "Impressions Autonomous Storefront Platform",
-    category: "Full-Stack",
-    Description: "A high-performance full-stack web application featuring an automated ZAR print pricing matrix switcher, background process routing (Digital/UV vs. Litho/Screen), integrated Cloudinary signatureless API file uploads, and a built-in localStorage client lead tracker workspace dashboard.",
-    image: "/projects/Impressions.png",
-    url: "https://design-print-shop.vercel.app/",
-    tag: ["React Frontend", "Tailwind v4", "Vite 8", "Automated Pricing", "Full-Stack Dev"]
-  },
-  {
-    id: 4,
     title: "InvestTrack: End-to-End Fintech UX/UI & Live Equity Dashboard",
     category: "Design-to-Code",
     Description: "An end-to-end product design and full-stack engineering showcase bridging UX/UI strategy and production code. Starts from agile FigJam work breakdown structures and high-fidelity mobile prototypes in Figma, culminating in a Node.js automation pipeline that compiles Figma design variables into Tailwind CSS v4 @theme tokens. Streams live NYSE and JSE ADR market quotes via Finnhub REST API with USD/ZAR conversion, live market hours status, weighted Beta risk scoring, Sector Allocation analytics, a 7-day net worth chart, and CSV exports.",
@@ -57,7 +30,7 @@ const project = [
     ]
   },
   {
-    id: 5,
+    id: 2,
     title: "StoreHouse: End-to-End Food Delivery UX/UI & React App",
     category: "Design-to-Code",
     Description: "An end-to-end mobile-first food delivery application bridging high-fidelity Figma prototyping with production React code via a custom Node.js automation script (parse-tokens.js) that compiles Figma design variables directly into Tailwind CSS v4 @theme tokens. Features interactive category filtering, real-time search, a dynamic spice-level slider, portion steppers, toppings/sides customizers, a slide-over multi-item cart drawer, Light/Dark theme switching, and ZAR checkout with 15% VAT calculation.",
@@ -81,8 +54,8 @@ const project = [
     ]
   },
   {
-    id: 6,
-    title: "sandless Construction: Corporate Landing Page & Design System",
+    id: 3,
+    title: "Sandless Construction: Corporate Landing Page & Design System",
     category: "Design-to-Code",
     Description: "An end-to-end corporate construction website bridging a scalable Figma Design System and reusable Component Library with production React and Tailwind CSS v4 code. Driven by an automated Node.js token compiler (build-tokens.js) that transforms Figma Variables into @theme tokens with Light/Dark mode switching, featuring an industrial hero section, overlapping editorial site photography, leadership team cards, and newsletter conversion flows.",
     image: "/projects/Construction Landing Page.png",
@@ -108,7 +81,7 @@ const project = [
     tag: ["Figma", "Design System", "Component Library", "HIFI Prototype", "UX/UI Design"]
   },
   {
-    id: 7,
+    id: 4,
     title: "VoyaSafari: Global Travel & Safari Booking Platform",
     category: "Design-to-Code",
     Description: "An end-to-end luxury safari and global travel booking application bridging a dark-mode Figma prototype with production React and Tailwind CSS v4 code. Driven by an automated Node.js token compiler (build-tokens.js) that transforms Figma Variables into semantic @theme tokens with Dark/Light mode switching, featuring an interactive destination and guest search engine, region filtering, real-time ZAR/USD currency conversion, regional destination showcases, verified traveler reviews, and an interactive reservation modal.",
@@ -142,6 +115,33 @@ const project = [
       "Vite",
       "Vercel"
     ]
+  },  
+  {
+    id: 5,
+    title: "Crypto Prices Tracker",
+    category: "Full-Stack",
+    Description: "A real-time cryptocurrency dashboard featuring a responsive 7-day historical price chart, live token statistics, and automated API-driven data syncing.",
+    image: "/projects/Crypto Tracker.png",
+    url: "https://crypto-price-website-six.vercel.app/",
+    tag: ["Html", "Css", "ReactJS", "Vite", "Recharts"]
+  },
+  {
+    id: 6,
+    title: "StoreHouse E-Commerce Store",
+    category: "Full-Stack",
+    Description: "A fully functional online shopping front-end application featuring product listings, detailed item views, and intuitive 'Add to Cart' functionality.",
+    image: "/projects/E-commerce App.png",
+    url: "https://ecommerce-website-ernest-jere1.vercel.app",
+    tag: ["Html", "Css", "ReactJS", "Tailwind"]
+  },
+  {
+    id: 7,
+    title: "Impressions Autonomous Storefront Platform",
+    category: "Full-Stack",
+    Description: "A high-performance full-stack web application featuring an automated ZAR print pricing matrix switcher, background process routing (Digital/UV vs. Litho/Screen), integrated Cloudinary signatureless API file uploads, and a built-in localStorage client lead tracker workspace dashboard.",
+    image: "/projects/Impressions.png",
+    url: "https://design-print-shop.vercel.app/",
+    tag: ["React Frontend", "Tailwind v4", "Vite 8", "Automated Pricing", "Full-Stack Dev"]
   },
   {
     id: 8,
